@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-28T15:30:11.558576+00:00",
-  "event_count": 9,
+  "generated_at": "2026-11-30T19:09:07.456008+00:00",
+  "event_count": 11,
   "events": [
     {
       "id": "meetup-317483522",
@@ -84,6 +84,26 @@
       "time_tbc": false
     },
     {
+      "id": "meetup-317644980",
+      "title": "Modeling Power BI with Code: Unlocking the Power of Semantic Link",
+      "start_at": "2026-12-10T18:30:00+00:00",
+      "format": "in_person",
+      "organiser": "London Microsoft Fabric & Power BI User Group",
+      "source": "Meetup",
+      "source_url": "https://www.meetup.com/london-fabug/events/317644980/",
+      "end_at": null,
+      "venue_name": "Tenth Revolution",
+      "address": "Aldgate House, 33 Aldgate High St, London, EC3N 1DL, London",
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [
+        "Data Analytics"
+      ],
+      "status": "scheduled",
+      "time_tbc": false
+    },
+    {
       "id": "rss-rss-teaching-statistics-section-agm-2026-(in-perso",
       "title": "RSS Teaching Statistics Section AGM 2026 (In person)",
       "start_at": "2026-12-11T12:00:00+00:00",
@@ -137,6 +157,26 @@
       "registration_status": "unknown",
       "topics": [
         "Data Science"
+      ],
+      "status": "scheduled",
+      "time_tbc": false
+    },
+    {
+      "id": "meetup-317628672",
+      "title": "Power BI Development in the Agentic Era",
+      "start_at": "2026-12-17T18:00:00+00:00",
+      "format": "online",
+      "organiser": "Microsoft Fabric UK",
+      "source": "Meetup",
+      "source_url": "https://www.meetup.com/microsoft-power-bi-uk/events/317628672/",
+      "end_at": null,
+      "venue_name": null,
+      "address": null,
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [
+        "Data Analytics"
       ],
       "status": "scheduled",
       "time_tbc": false
@@ -1413,6 +1453,18 @@
       "event_id": "meetup-316567109",
       "title": "GPU, CUDA, and PyTorch Performance Optimizations",
       "action": "removed from source"
+    },
+    {
+      "at": "2026-11-30T19:09:07.456008+00:00",
+      "event_id": "meetup-317628672",
+      "title": "Power BI Development in the Agentic Era",
+      "action": "added"
+    },
+    {
+      "at": "2026-11-30T19:09:07.456008+00:00",
+      "event_id": "meetup-317644980",
+      "title": "Modeling Power BI with Code: Unlocking the Power of Semantic Link",
+      "action": "added"
     }
   ]
 }
