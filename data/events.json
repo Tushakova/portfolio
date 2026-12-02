@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T19:09:07.456008+00:00",
-  "event_count": 11,
+  "generated_at": "2026-12-02T02:23:43.152079+00:00",
+  "event_count": 12,
   "events": [
     {
-      "id": "meetup-317483522",
-      "title": "PyData London - 112th Meetup",
-      "start_at": "2026-12-01T17:30:00+00:00",
-      "format": "in_person",
-      "organiser": "PyData London Meetup",
+      "id": "meetup-317604415",
+      "title": "Lakebase: The Missing Piece in the Databricks Puzzle?",
+      "start_at": "2026-12-02T12:00:00+00:00",
+      "format": "online",
+      "organiser": "UK Databricks User Group | Powered by Champions & Unifeye",
       "source": "Meetup",
-      "source_url": "https://www.meetup.com/pydata-london-meetup/events/317483522/",
+      "source_url": "https://www.meetup.com/databricks-practitioners-uk/events/317604415/",
       "end_at": null,
-      "venue_name": "London",
-      "address": "London, UK, London",
+      "venue_name": null,
+      "address": null,
       "is_free": null,
       "price_from_gbp": null,
       "registration_status": "unknown",
       "topics": [
-        "Data Science"
+        "Data Analytics"
       ],
       "status": "scheduled",
       "time_tbc": false
@@ -162,6 +162,26 @@
       "time_tbc": false
     },
     {
+      "id": "meetup-317605932",
+      "title": "Where Should You Write Your Databricks Code in 2027?",
+      "start_at": "2026-12-16T12:00:00+00:00",
+      "format": "online",
+      "organiser": "UK Databricks User Group | Powered by Champions & Unifeye",
+      "source": "Meetup",
+      "source_url": "https://www.meetup.com/databricks-practitioners-uk/events/317605932/",
+      "end_at": null,
+      "venue_name": null,
+      "address": null,
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [
+        "Data Analytics"
+      ],
+      "status": "scheduled",
+      "time_tbc": false
+    },
+    {
       "id": "meetup-317628672",
       "title": "Power BI Development in the Agentic Era",
       "start_at": "2026-12-17T18:00:00+00:00",
@@ -226,6 +246,26 @@
     }
   ],
   "past_events": [
+    {
+      "id": "meetup-317483522",
+      "title": "PyData London - 112th Meetup",
+      "start_at": "2026-12-01T17:30:00+00:00",
+      "format": "in_person",
+      "organiser": "PyData London Meetup",
+      "source": "Meetup",
+      "source_url": "https://www.meetup.com/pydata-london-meetup/events/317483522/",
+      "end_at": null,
+      "venue_name": "London",
+      "address": "London, UK, London",
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [
+        "Data Science"
+      ],
+      "status": "scheduled",
+      "time_tbc": false
+    },
     {
       "id": "meetup-316997928",
       "title": "Fireside: AI with Prod Data - Hype vs Reality",
@@ -1465,6 +1505,24 @@
       "event_id": "meetup-317644980",
       "title": "Modeling Power BI with Code: Unlocking the Power of Semantic Link",
       "action": "added"
+    },
+    {
+      "at": "2026-12-02T02:23:43.152079+00:00",
+      "event_id": "meetup-317605932",
+      "title": "Where Should You Write Your Databricks Code in 2027?",
+      "action": "added"
+    },
+    {
+      "at": "2026-12-02T02:23:43.152079+00:00",
+      "event_id": "meetup-317604415",
+      "title": "Lakebase: The Missing Piece in the Databricks Puzzle?",
+      "action": "added"
+    },
+    {
+      "at": "2026-12-02T02:23:43.152079+00:00",
+      "event_id": "meetup-317483522",
+      "title": "PyData London - 112th Meetup",
+      "action": "archived"
     }
   ]
 }
