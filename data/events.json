@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T02:23:43.152079+00:00",
-  "event_count": 12,
+  "generated_at": "2026-12-03T07:15:03.871251+00:00",
+  "event_count": 11,
   "events": [
     {
-      "id": "meetup-317604415",
-      "title": "Lakebase: The Missing Piece in the Databricks Puzzle?",
-      "start_at": "2026-12-02T12:00:00+00:00",
+      "id": "meetup-317564520",
+      "title": "Azure Databricks Data\nEngineering Workshop (Part1:\nSetup)",
+      "start_at": "2026-12-05T13:00:00+00:00",
       "format": "online",
-      "organiser": "UK Databricks User Group | Powered by Champions & Unifeye",
+      "organiser": "Azure Databricks in 60 days @ BricksHub",
       "source": "Meetup",
-      "source_url": "https://www.meetup.com/databricks-practitioners-uk/events/317604415/",
+      "source_url": "https://www.meetup.com/azure-databricks-in-60-days/events/317564520/",
       "end_at": null,
       "venue_name": null,
       "address": null,
@@ -18,27 +18,7 @@
       "price_from_gbp": null,
       "registration_status": "unknown",
       "topics": [
-        "Data Analytics"
-      ],
-      "status": "scheduled",
-      "time_tbc": false
-    },
-    {
-      "id": "meetup-317422766",
-      "title": "London PyTorch #29",
-      "start_at": "2026-12-02T18:00:00+00:00",
-      "format": "in_person",
-      "organiser": "London PyTorch Meetup",
-      "source": "Meetup",
-      "source_url": "https://www.meetup.com/london-pytorch-meetup/events/317422766/",
-      "end_at": null,
-      "venue_name": "Huxley clore, ICL",
-      "address": "180 Queen's Gate, Kensington, London",
-      "is_free": null,
-      "price_from_gbp": null,
-      "registration_status": "unknown",
-      "topics": [
-        "Data Science"
+        "Data Engineering"
       ],
       "status": "scheduled",
       "time_tbc": false
@@ -246,6 +226,46 @@
     }
   ],
   "past_events": [
+    {
+      "id": "meetup-317422766",
+      "title": "London PyTorch #29",
+      "start_at": "2026-12-02T18:00:00+00:00",
+      "format": "in_person",
+      "organiser": "London PyTorch Meetup",
+      "source": "Meetup",
+      "source_url": "https://www.meetup.com/london-pytorch-meetup/events/317422766/",
+      "end_at": null,
+      "venue_name": "Huxley clore, ICL",
+      "address": "180 Queen's Gate, Kensington, London",
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [
+        "Data Science"
+      ],
+      "status": "scheduled",
+      "time_tbc": false
+    },
+    {
+      "id": "meetup-317604415",
+      "title": "Lakebase: The Missing Piece in the Databricks Puzzle?",
+      "start_at": "2026-12-02T12:00:00+00:00",
+      "format": "online",
+      "organiser": "UK Databricks User Group | Powered by Champions & Unifeye",
+      "source": "Meetup",
+      "source_url": "https://www.meetup.com/databricks-practitioners-uk/events/317604415/",
+      "end_at": null,
+      "venue_name": null,
+      "address": null,
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [
+        "Data Analytics"
+      ],
+      "status": "scheduled",
+      "time_tbc": false
+    },
     {
       "id": "meetup-317483522",
       "title": "PyData London - 112th Meetup",
@@ -1522,6 +1542,24 @@
       "at": "2026-12-02T02:23:43.152079+00:00",
       "event_id": "meetup-317483522",
       "title": "PyData London - 112th Meetup",
+      "action": "archived"
+    },
+    {
+      "at": "2026-12-03T07:15:03.871251+00:00",
+      "event_id": "meetup-317564520",
+      "title": "Azure Databricks Data\nEngineering Workshop (Part1:\nSetup)",
+      "action": "added"
+    },
+    {
+      "at": "2026-12-03T07:15:03.871251+00:00",
+      "event_id": "meetup-317604415",
+      "title": "Lakebase: The Missing Piece in the Databricks Puzzle?",
+      "action": "archived"
+    },
+    {
+      "at": "2026-12-03T07:15:03.871251+00:00",
+      "event_id": "meetup-317422766",
+      "title": "London PyTorch #29",
       "action": "archived"
     }
   ]
