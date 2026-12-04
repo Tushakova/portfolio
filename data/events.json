@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T07:15:03.871251+00:00",
-  "event_count": 11,
+  "generated_at": "2026-12-04T14:49:10.259930+00:00",
+  "event_count": 12,
   "events": [
     {
       "id": "meetup-317564520",
@@ -137,6 +137,26 @@
       "registration_status": "unknown",
       "topics": [
         "Data Science"
+      ],
+      "status": "scheduled",
+      "time_tbc": false
+    },
+    {
+      "id": "meetup-317688107",
+      "title": "Databricks User Group Festive Social",
+      "start_at": "2026-12-15T18:00:00+00:00",
+      "format": "in_person",
+      "organiser": "Databricks London Meetup",
+      "source": "Meetup",
+      "source_url": "https://www.meetup.com/databricks-london/events/317688107/",
+      "end_at": null,
+      "venue_name": "London",
+      "address": "London, UK, London",
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [
+        "Data Analytics"
       ],
       "status": "scheduled",
       "time_tbc": false
@@ -1561,6 +1581,12 @@
       "event_id": "meetup-317422766",
       "title": "London PyTorch #29",
       "action": "archived"
+    },
+    {
+      "at": "2026-12-04T14:49:10.259930+00:00",
+      "event_id": "meetup-317688107",
+      "title": "Databricks User Group Festive Social",
+      "action": "added"
     }
   ]
 }
