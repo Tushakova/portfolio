@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T15:36:06.462704+00:00",
-  "event_count": 11,
+  "generated_at": "2026-12-08T18:21:26.105348+00:00",
+  "event_count": 10,
   "events": [
     {
       "id": "meetup-317164763",
@@ -98,26 +98,6 @@
       "price_from_gbp": null,
       "registration_status": "open",
       "topics": [],
-      "status": "scheduled",
-      "time_tbc": false
-    },
-    {
-      "id": "meetup-316622430",
-      "title": "GPU, CUDA, and PyTorch Performance Optimizations",
-      "start_at": "2026-12-14T17:00:00+00:00",
-      "format": "online",
-      "organiser": "AI Performance Engineering Meetup (London - Cambridge)",
-      "source": "Meetup",
-      "source_url": "https://www.meetup.com/ai-performance-engineering-london-cambridge/events/316622430/",
-      "end_at": null,
-      "venue_name": null,
-      "address": null,
-      "is_free": null,
-      "price_from_gbp": null,
-      "registration_status": "unknown",
-      "topics": [
-        "Data Science"
-      ],
       "status": "scheduled",
       "time_tbc": false
     },
@@ -1572,6 +1552,12 @@
       "at": "2026-12-05T15:36:06.462704+00:00",
       "event_id": "meetup-317564520",
       "title": "Azure Databricks Data\nEngineering Workshop (Part1:\nSetup)",
+      "action": "removed from source"
+    },
+    {
+      "at": "2026-12-08T18:21:26.105348+00:00",
+      "event_id": "meetup-316622430",
+      "title": "GPU, CUDA, and PyTorch Performance Optimizations",
       "action": "removed from source"
     }
   ]
