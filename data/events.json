@@ -1,46 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T23:27:08.917637+00:00",
-  "event_count": 7,
+  "generated_at": "2026-12-12T22:08:35.147197+00:00",
+  "event_count": 5,
   "events": [
-    {
-      "id": "rss-rss-teaching-statistics-section-agm-2026-(in-perso",
-      "title": "RSS Teaching Statistics Section AGM 2026 (In person)",
-      "start_at": "2026-12-11T12:00:00+00:00",
-      "format": "in_person",
-      "organiser": "Royal Statistical Society",
-      "source": "Royal Statistical Society",
-      "source_url": "https://rss.org.uk/training-events/events/events-2026/section-groups/rss-teaching-statistics-section-agm-2026-(in-perso/",
-      "end_at": null,
-      "venue_name": "Imperial College London",
-      "address": "Imperial College London",
-      "is_free": null,
-      "price_from_gbp": null,
-      "registration_status": "unknown",
-      "topics": [
-        "Statistics"
-      ],
-      "status": "scheduled",
-      "time_tbc": false
-    },
-    {
-      "id": "rss-advances-in-causal-inference-for-healthcare-an-(1)",
-      "title": "Advances in Causal Inference for Healthcare and Society (In person)",
-      "start_at": "2026-12-11T14:00:00+00:00",
-      "format": "in_person",
-      "organiser": "Royal Statistical Society",
-      "source": "Royal Statistical Society",
-      "source_url": "https://rss.org.uk/training-events/events/events-2026/section-groups/advances-in-causal-inference-for-healthcare-an-(1)/",
-      "end_at": null,
-      "venue_name": "Department of Mathematics, Imperial College London",
-      "address": "Department of Mathematics, Imperial College London",
-      "is_free": null,
-      "price_from_gbp": null,
-      "registration_status": "unknown",
-      "topics": [],
-      "status": "scheduled",
-      "time_tbc": false
-    },
     {
       "id": "meetup-317688107",
       "title": "Databricks User Group Festive Social",
@@ -146,6 +108,44 @@
     }
   ],
   "past_events": [
+    {
+      "id": "rss-advances-in-causal-inference-for-healthcare-an-(1)",
+      "title": "Advances in Causal Inference for Healthcare and Society (In person)",
+      "start_at": "2026-12-11T14:00:00+00:00",
+      "format": "in_person",
+      "organiser": "Royal Statistical Society",
+      "source": "Royal Statistical Society",
+      "source_url": "https://rss.org.uk/training-events/events/events-2026/section-groups/advances-in-causal-inference-for-healthcare-an-(1)/",
+      "end_at": null,
+      "venue_name": "Department of Mathematics, Imperial College London",
+      "address": "Department of Mathematics, Imperial College London",
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [],
+      "status": "scheduled",
+      "time_tbc": false
+    },
+    {
+      "id": "rss-rss-teaching-statistics-section-agm-2026-(in-perso",
+      "title": "RSS Teaching Statistics Section AGM 2026 (In person)",
+      "start_at": "2026-12-11T12:00:00+00:00",
+      "format": "in_person",
+      "organiser": "Royal Statistical Society",
+      "source": "Royal Statistical Society",
+      "source_url": "https://rss.org.uk/training-events/events/events-2026/section-groups/rss-teaching-statistics-section-agm-2026-(in-perso/",
+      "end_at": null,
+      "venue_name": "Imperial College London",
+      "address": "Imperial College London",
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [
+        "Statistics"
+      ],
+      "status": "scheduled",
+      "time_tbc": false
+    },
     {
       "id": "meetup-317164763",
       "title": "PyData Global 2026",
@@ -1569,6 +1569,18 @@
       "event_id": "rss-rss-teaching-statistics-section-agm-2026-(in-perso",
       "title": "RSS Teaching Statistics Section AGM 2026 (In person)",
       "action": "updated"
+    },
+    {
+      "at": "2026-12-12T22:08:35.147197+00:00",
+      "event_id": "rss-rss-teaching-statistics-section-agm-2026-(in-perso",
+      "title": "RSS Teaching Statistics Section AGM 2026 (In person)",
+      "action": "archived"
+    },
+    {
+      "at": "2026-12-12T22:08:35.147197+00:00",
+      "event_id": "rss-advances-in-causal-inference-for-healthcare-an-(1)",
+      "title": "Advances in Causal Inference for Healthcare and Society (In person)",
+      "action": "archived"
     }
   ]
 }
