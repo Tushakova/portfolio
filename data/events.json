@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T02:18:13.389582+00:00",
+  "generated_at": "2026-12-17T13:00:12.884128+00:00",
   "event_count": 4,
   "events": [
     {
-      "id": "meetup-317628672",
-      "title": "Power BI Development in the Agentic Era",
-      "start_at": "2026-12-17T18:00:00+00:00",
+      "id": "meetup-317605932",
+      "title": "Where Should You Write Your Databricks Code in 2027?",
+      "start_at": "2027-01-06T12:00:00+00:00",
       "format": "online",
-      "organiser": "Microsoft Fabric UK",
+      "organiser": "UK Databricks User Group | Powered by Champions & Unifeye",
       "source": "Meetup",
-      "source_url": "https://www.meetup.com/microsoft-power-bi-uk/events/317628672/",
+      "source_url": "https://www.meetup.com/databricks-practitioners-uk/events/317605932/",
       "end_at": null,
       "venue_name": null,
       "address": null,
@@ -24,13 +24,13 @@
       "time_tbc": false
     },
     {
-      "id": "meetup-317605932",
-      "title": "Where Should You Write Your Databricks Code in 2027?",
-      "start_at": "2027-01-06T12:00:00+00:00",
+      "id": "meetup-317628672",
+      "title": "Power BI Development in the Agentic Era",
+      "start_at": "2027-01-07T18:00:00+00:00",
       "format": "online",
-      "organiser": "UK Databricks User Group | Powered by Champions & Unifeye",
+      "organiser": "Microsoft Fabric UK",
       "source": "Meetup",
-      "source_url": "https://www.meetup.com/databricks-practitioners-uk/events/317605932/",
+      "source_url": "https://www.meetup.com/microsoft-power-bi-uk/events/317628672/",
       "end_at": null,
       "venue_name": null,
       "address": null,
@@ -1593,6 +1593,12 @@
       "event_id": "meetup-317688107",
       "title": "Databricks User Group Festive Social",
       "action": "archived"
+    },
+    {
+      "at": "2026-12-17T13:00:12.884128+00:00",
+      "event_id": "meetup-317628672",
+      "title": "Power BI Development in the Agentic Era",
+      "action": "updated"
     }
   ]
 }
