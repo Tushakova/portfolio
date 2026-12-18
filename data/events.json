@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T13:00:12.884128+00:00",
-  "event_count": 4,
+  "generated_at": "2026-12-18T12:42:32.357028+00:00",
+  "event_count": 5,
   "events": [
     {
       "id": "meetup-317605932",
@@ -31,6 +31,26 @@
       "organiser": "Microsoft Fabric UK",
       "source": "Meetup",
       "source_url": "https://www.meetup.com/microsoft-power-bi-uk/events/317628672/",
+      "end_at": null,
+      "venue_name": null,
+      "address": null,
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [
+        "Data Analytics"
+      ],
+      "status": "scheduled",
+      "time_tbc": false
+    },
+    {
+      "id": "meetup-317859762",
+      "title": "Databricks Retro 2026",
+      "start_at": "2027-01-13T12:00:00+00:00",
+      "format": "online",
+      "organiser": "UK Databricks User Group | Powered by Champions & Unifeye",
+      "source": "Meetup",
+      "source_url": "https://www.meetup.com/databricks-practitioners-uk/events/317859762/",
       "end_at": null,
       "venue_name": null,
       "address": null,
@@ -1599,6 +1619,12 @@
       "event_id": "meetup-317628672",
       "title": "Power BI Development in the Agentic Era",
       "action": "updated"
+    },
+    {
+      "at": "2026-12-18T12:42:32.357028+00:00",
+      "event_id": "meetup-317859762",
+      "title": "Databricks Retro 2026",
+      "action": "added"
     }
   ]
 }
