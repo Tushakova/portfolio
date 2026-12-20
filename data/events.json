@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-19T12:01:51.428285+00:00",
+  "generated_at": "2026-12-20T12:12:26.512330+00:00",
   "event_count": 6,
   "events": [
     {
@@ -11,6 +11,26 @@
       "organiser": "UK Databricks User Group | Powered by Champions & Unifeye",
       "source": "Meetup",
       "source_url": "https://www.meetup.com/databricks-practitioners-uk/events/317605932/",
+      "end_at": null,
+      "venue_name": null,
+      "address": null,
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [
+        "Data Analytics"
+      ],
+      "status": "scheduled",
+      "time_tbc": false
+    },
+    {
+      "id": "meetup-317822296",
+      "title": "SQL Community Call: Azure SQL for Agent Builders: From Container to Cloud",
+      "start_at": "2027-01-07T17:00:00+00:00",
+      "format": "online",
+      "organiser": "Oxford Microsoft Data Platform Group",
+      "source": "Meetup",
+      "source_url": "https://www.meetup.com/oxford-microsoft-data-platform-group/events/317822296/",
       "end_at": null,
       "venue_name": null,
       "address": null,
@@ -51,26 +71,6 @@
       "organiser": "UK Databricks User Group | Powered by Champions & Unifeye",
       "source": "Meetup",
       "source_url": "https://www.meetup.com/databricks-practitioners-uk/events/317859762/",
-      "end_at": null,
-      "venue_name": null,
-      "address": null,
-      "is_free": null,
-      "price_from_gbp": null,
-      "registration_status": "unknown",
-      "topics": [
-        "Data Analytics"
-      ],
-      "status": "scheduled",
-      "time_tbc": false
-    },
-    {
-      "id": "meetup-317789498",
-      "title": "From Batch to Real Time: Build a Data Foundation for Analytics and AI",
-      "start_at": "2027-01-27T18:00:00+00:00",
-      "format": "online",
-      "organiser": "ODSC AI London",
-      "source": "Meetup",
-      "source_url": "https://www.meetup.com/london-data-science-odsc/events/317789498/",
       "end_at": null,
       "venue_name": null,
       "address": null,
@@ -1651,6 +1651,18 @@
       "event_id": "meetup-317789498",
       "title": "From Batch to Real Time: Build a Data Foundation for Analytics and AI",
       "action": "added"
+    },
+    {
+      "at": "2026-12-20T12:12:26.512330+00:00",
+      "event_id": "meetup-317822296",
+      "title": "SQL Community Call: Azure SQL for Agent Builders: From Container to Cloud",
+      "action": "added"
+    },
+    {
+      "at": "2026-12-20T12:12:26.512330+00:00",
+      "event_id": "meetup-317789498",
+      "title": "From Batch to Real Time: Build a Data Foundation for Analytics and AI",
+      "action": "removed from source"
     }
   ]
 }
