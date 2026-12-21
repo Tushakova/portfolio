@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T12:12:26.512330+00:00",
-  "event_count": 6,
+  "generated_at": "2026-12-21T15:15:00.201404+00:00",
+  "event_count": 8,
   "events": [
     {
       "id": "meetup-317605932",
@@ -64,6 +64,26 @@
       "time_tbc": false
     },
     {
+      "id": "meetup-317906612",
+      "title": "SQL for Analysts – Basics || FREE Community Training",
+      "start_at": "2027-01-13T10:00:00+00:00",
+      "format": "online",
+      "organiser": "London Digital Analytics",
+      "source": "Meetup",
+      "source_url": "https://www.meetup.com/london-digital-analytics/events/317906612/",
+      "end_at": null,
+      "venue_name": null,
+      "address": null,
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [
+        "Data Analytics"
+      ],
+      "status": "scheduled",
+      "time_tbc": false
+    },
+    {
       "id": "meetup-317859762",
       "title": "Databricks Retro 2026",
       "start_at": "2027-01-13T12:00:00+00:00",
@@ -71,6 +91,26 @@
       "organiser": "UK Databricks User Group | Powered by Champions & Unifeye",
       "source": "Meetup",
       "source_url": "https://www.meetup.com/databricks-practitioners-uk/events/317859762/",
+      "end_at": null,
+      "venue_name": null,
+      "address": null,
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [
+        "Data Analytics"
+      ],
+      "status": "scheduled",
+      "time_tbc": false
+    },
+    {
+      "id": "meetup-317789498",
+      "title": "From Batch to Real Time: Build a Data Foundation for Analytics and AI",
+      "start_at": "2027-01-27T18:00:00+00:00",
+      "format": "online",
+      "organiser": "ODSC AI London",
+      "source": "Meetup",
+      "source_url": "https://www.meetup.com/london-data-science-odsc/events/317789498/",
       "end_at": null,
       "venue_name": null,
       "address": null,
@@ -1663,6 +1703,18 @@
       "event_id": "meetup-317789498",
       "title": "From Batch to Real Time: Build a Data Foundation for Analytics and AI",
       "action": "removed from source"
+    },
+    {
+      "at": "2026-12-21T15:15:00.201404+00:00",
+      "event_id": "meetup-317789498",
+      "title": "From Batch to Real Time: Build a Data Foundation for Analytics and AI",
+      "action": "restored"
+    },
+    {
+      "at": "2026-12-21T15:15:00.201404+00:00",
+      "event_id": "meetup-317906612",
+      "title": "SQL for Analysts – Basics || FREE Community Training",
+      "action": "added"
     }
   ]
 }
