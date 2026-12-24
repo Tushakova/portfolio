@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T13:46:00.716773+00:00",
-  "event_count": 9,
+  "generated_at": "2026-12-24T13:51:23.490077+00:00",
+  "event_count": 10,
   "events": [
     {
       "id": "meetup-317930636",
@@ -119,6 +119,26 @@
       "registration_status": "unknown",
       "topics": [
         "Data Analytics"
+      ],
+      "status": "scheduled",
+      "time_tbc": false
+    },
+    {
+      "id": "meetup-317929698",
+      "title": "Experimentation London Meetup #14",
+      "start_at": "2027-01-27T18:00:00+00:00",
+      "format": "in_person",
+      "organiser": "Experimentation London Meetup",
+      "source": "Meetup / organiser",
+      "source_url": "https://www.experimentationlondon.com/",
+      "end_at": "2027-01-27T20:30:00+00:00",
+      "venue_name": "Farringdon Offices",
+      "address": "16 St John's Ln",
+      "is_free": null,
+      "price_from_gbp": null,
+      "registration_status": "unknown",
+      "topics": [
+        "Experimentation"
       ],
       "status": "scheduled",
       "time_tbc": false
@@ -1752,6 +1772,12 @@
       "at": "2026-12-23T13:46:00.716773+00:00",
       "event_id": "meetup-317930636",
       "title": "PyData London - 113th Meetup",
+      "action": "added"
+    },
+    {
+      "at": "2026-12-24T13:51:23.490077+00:00",
+      "event_id": "meetup-317929698",
+      "title": "Experimentation London Meetup #14",
       "action": "added"
     }
   ]
